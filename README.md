@@ -1,5 +1,7 @@
 # news-trade
 
+> **Status:** early personal prototype. Order execution is still a stub, and the project is not under active development.
+
 A multi-agent, news-driven trading system built with **LangGraph**, **Claude**, and **Alpaca Markets**.
 
 The system monitors financial news in real time, analyses sentiment with Claude, generates trade signals, validates them against risk rules, and executes paper trades — all coordinated through a LangGraph state graph.
